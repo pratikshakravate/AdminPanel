@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sidebar */
+.Nav {
+  width: 240px;
+  margin-top: -70px;
+  position: fixed;
+  box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+  background: linear-gradient(195deg, rgb(66, 66, 74), rgb(25, 25, 25));
+  border-right: 1px solid #eaeaea;
+  background-color: #15283c!important;
+  background-image: url(https://themewagon.github.io/pluto/images/layout_img/pattern_h.png);
+}
+.custom-dropdown .dropdown-toggle {
+  display: flex;
+  align-items: center;
+  color: white !important;
+}
+
+.custom-dropdown .dropdown-toggle::after {
+  margin-left: 8px;
+  vertical-align: middle;
+  border-top-color: white; /* dropdown arrow white */
+}
+
+.headerNav{
+  height: 70px;
+  margin-left: 230px;
+  border-bottom:1px solid #eaeaea;
+  background-color: #15283c;
+  background-image: url(https://themewagon.github.io/pluto/images/layout_img/pattern_h.png);
+}
+
+/* Dashboard */
+/* 
+.cardDash{
+  width:50px;
+  height:50px;
+  margin-left:-10px;
+  margin-top:-80px;
+  background-color: color #0d6efd !important;;
+  border-radius:12px;
+} */
